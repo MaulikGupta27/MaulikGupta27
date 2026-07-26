@@ -4,7 +4,7 @@
 </h1>
 
 <p align="center">
-  <strong>Agentic AI Developer | Full Stack MERN Developer | Open-Source Contributor</strong>
+  <strong>Agentic AI Developer | MERN Stack Developer | Open Source Contributor</strong>
 </p>
 
 <p align="center">
@@ -20,11 +20,12 @@
 
 ## ⚡ Quick Bits
 
-- 🤖 Building AI agents using **Agentic AI, LangChain, LangGraph, and LLMs**.
-- 🚀 Developing scalable full-stack applications using the **MERN Stack**.
-- 🛠️ Open-Source Contributor at **SSoC 2025**.
-- 💻 Strong foundation in **Data Structures & Algorithms (C++)**.
-- 🌱 Passionate about building AI-powered developer tools and modern web applications.
+- 🤖 Building **Agentic AI** applications using **LangChain, LangGraph, OpenAI APIs, and LLMs**.
+- 🚀 Developing scalable **MERN Stack** applications with clean architecture and REST APIs.
+- 🧠 Exploring **Multi-Agent Systems, RAG, and AI Workflow Orchestration**.
+- 💻 Strong foundation in **Data Structures & Algorithms (C++)** and problem-solving.
+- 🌱 Passionate about building AI-powered products that solve real-world problems.
+- 🛠️ Open Source Contributor at **SSoC 2025**.
 
 ---
 
@@ -39,23 +40,19 @@
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
 
-  <!-- Frontend -->
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
   <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS"/>
   <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"/>
   <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion"/>
 
-  <!-- Backend -->
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
   <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js"/>
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
 
-  <!-- AI -->
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge" alt="LangChain"/>
   <img src="https://img.shields.io/badge/LangGraph-6C63FF?style=for-the-badge" alt="LangGraph"/>
   <img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI API"/>
 
-  <!-- Utilities -->
   <img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.io"/>
   <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
@@ -78,13 +75,3 @@
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=maulikgupta27&theme=react-dark&hide_border=true&area=true" width="100%"/>
 </p>
-
----
-
-## 🎯 Current Focus
-
-- 🤖 Building Agentic AI & Multi-Agent Systems
-- 🧠 Learning advanced LLM orchestration
-- 🚀 Developing production-ready MERN applications
-- ⚡ Creating AI-powered developer tools
-- 🌍 Contributing to Open Source
