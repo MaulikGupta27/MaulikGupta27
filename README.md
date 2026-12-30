@@ -13,8 +13,8 @@
 
 ## ⚡ Quick Bits
 
-- 🎓 Final-year **Electronics & Communication Engineering** student at **NIT Kurukshetra** · Class of 2027
-- 🏆 **Rank 7 at SSoC 2025** · Contributed to Eventmappr, AutoEDA and Notes-App
+- 🎓 Final-year **Electronics & Communication Engineering** student · Class of 2027
+- 🛠️ I contributed to **Eventmappr**, **AutoEDA** and **Notes-App**.
 - 💻 I solve algorithm problems in **C++** and build web apps with **JavaScript** and **Python**.
 
 ## 🚀 Featured Projects
