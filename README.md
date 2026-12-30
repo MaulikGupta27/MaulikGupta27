@@ -13,7 +13,6 @@
 
 ## ⚡ Quick Bits
 
-- 🎓 Final-year **Electronics & Communication Engineering** student · Class of 2027
 - 🛠️ I contributed to **Eventmappr**, **AutoEDA** and **Notes-App**.
 - 💻 I solve algorithm problems in **C++** and build web apps with **JavaScript** and **Python**.
 
